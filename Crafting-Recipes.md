@@ -19,10 +19,13 @@ Feather Fan <br>
 ![](http://i.imgur.com/XpGFWeU.png)
 
 HydroPouch <br>
+![](http://i.imgur.com/BHbmgO7.png)
 
 Filtered Water HydroPouch <br>
+![w/ Dirty Water HydroPouch](http://i.imgur.com/uFwcDr6.png)
 
 Cold Water HydroPouch <br>
+![w/ Filtered Water HydroPouch](http://i.imgur.com/ut6Thek.png)
 
 Ice Cream <br>
 ![Shapeless](http://i.imgur.com/F50aFbz.png)
