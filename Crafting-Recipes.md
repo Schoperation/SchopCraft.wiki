@@ -3,6 +3,6 @@
 In alphabetical order.
 
 
-Canteen
+Canteen '<br>'
 ![](http://i.imgur.com/O4wSigd.png)
 
