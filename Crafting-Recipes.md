@@ -6,10 +6,10 @@ In alphabetical order.
 Canteen <br>
 ![](http://i.imgur.com/O4wSigd.png)
 
-Filtered Water Canteen <br>
+Filtered Water Canteen (uses Dirty Water Canteen) <br>
 ![w/ Dirty Water Canteen](http://i.imgur.com/JPOaNEn.png)
 
-Cold Water Canteen <br>
+Cold Water Canteen (uses Filtered Water Canteen) <br>
 ![w/ Filtered Water Canteen](http://i.imgur.com/QbCXjgs.png)
 
 Charcoal Filter <br>
@@ -21,10 +21,10 @@ Feather Fan <br>
 HydroPouch <br>
 ![](http://i.imgur.com/BHbmgO7.png)
 
-Filtered Water HydroPouch <br>
+Filtered Water HydroPouch (uses Dirty Water HydroPouch) <br>
 ![w/ Dirty Water HydroPouch](http://i.imgur.com/uFwcDr6.png)
 
-Cold Water HydroPouch <br>
+Cold Water HydroPouch (uses Filtered Water HydroPouch) <br>
 ![w/ Filtered Water HydroPouch](http://i.imgur.com/ut6Thek.png)
 
 Ice Cream <br>
