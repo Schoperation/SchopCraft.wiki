@@ -11,3 +11,5 @@ Cauldrons act as rain collectors. While it's raining, they fill up and you can c
 Glass bottles currently don't do anything related to thirst, and I doubt they ever will. Canteens do the trick just fine.
 
 ![](http://i.imgur.com/DZ4W70n.png) 
+
+![](http://i.imgur.com/zwCSIkX.gif)
