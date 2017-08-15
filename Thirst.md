@@ -1,1 +1,1 @@
-![](http://imgur.com/zwCSIkX)
+'<iframe class="imgur-embed" width="100%" height="483" frameborder="0" src="http://i.imgur.com/zwCSIkX.gifv#embed"></iframe>'
