@@ -2,7 +2,7 @@
 **[Crafting Recipes](https://github.com/Schoperation/SchopCraft/wiki/Crafting-Recipes)**<p/>
 
 ### Mechanics<br/>
-Temperature<br/>
+[Temperature](https://github.com/Schoperation/SchopCraft/wiki/Temperature)<br/>
 [Thirst](https://github.com/Schoperation/SchopCraft/wiki/Thirst)<br/>
 [Sanity](https://github.com/Schoperation/SchopCraft/wiki/Sanity)<br/>
 Wetness<br/>
