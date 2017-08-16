@@ -1,6 +1,6 @@
 Upon death, you'll respawn as a ghost on your point of death. If you happen to die in another dimension, you'll probably respawn either by the corresponding portal in the Overworld or near the world spawn point (0,0).
 
-As a ghost, you are quite limited on what you can do. You can't pick up items, interact with anything, nor see yourself. On the bright side, you don't have to worry about those other mechanics, and you're also invincible.
+As a ghost, you are quite limited on what you can do. You can't pick up items, interact with anything, nor see yourself. On the bright side, you don't have to worry about those other mechanics, and you're also invincible. You also make other players feel anxious and cold when you're in their presence.
 
 At night, you gain energy (measured in Ghastly Plasmic Units, or GPUs) which'll enable you to sprint, move faster, and show yourself to the living world.
 
