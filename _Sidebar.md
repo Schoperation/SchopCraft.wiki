@@ -4,7 +4,7 @@
 ### Mechanics<br/>
 Temperature<br/>
 [Thirst](https://github.com/Schoperation/SchopCraft/wiki/Thirst)<br/>
-Sanity<br/>
+[Sanity](https://github.com/Schoperation/SchopCraft/wiki/Sanity)<br/>
 Wetness<br/>
 Ghost Mode<br/>
 Seasons<br/>
