@@ -31,7 +31,7 @@ Ice Cream <br>
 ![Shapeless](http://i.imgur.com/F50aFbz.png)
 
 Lucid Block <br>
-![](http://i.imgur.com/dCCvrh9.png)
+![](http://i.imgur.com/B38ogIR.png)
 
 Lucid Dream Essence <br>
-![](http://i.imgur.com/N9Cj41g.png)
+![](http://i.imgur.com/CcDEzuF.png)
