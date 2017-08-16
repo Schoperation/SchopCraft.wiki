@@ -7,4 +7,4 @@ Temperature<br/>
 [Sanity](https://github.com/Schoperation/SchopCraft/wiki/Sanity)<br/>
 Wetness<br/>
 Ghost Mode<br/>
-Seasons<br/>
+[Seasons](https://github.com/Schoperation/SchopCraft/wiki/Seasons)<br/>
