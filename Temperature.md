@@ -1,18 +1,18 @@
 This is the main feature/culprit of the mod. It should be fairly self-explanatory, just like in mods that also implemented this.
 
-You can warm yourself up by:
--Being in warm biomes 
--Wearing leather armor (and sometimes metal armor) 
--Standing near heat sources (such as fire and burning furnaces)
--Eating warm food
--Being out in the sun 
+You can warm yourself up by:<br>
+-Being in warm biomes <br>
+-Wearing leather armor (and sometimes metal armor) <br>
+-Standing near heat sources (such as fire and burning furnaces) <br>
+-Eating warm food <br>
+-Being out in the sun <p>
 
-You can cool yourself down by:
--Being in cold biomes 
--Being out at night
--Eating cold foods
--Being drenched in water
--Sometimes wearing metal armor 
+You can cool yourself down by: <br>
+-Being in cold biomes <br>
+-Being out at night <br>
+-Eating cold foods <br>
+-Being drenched in water <br>
+-Sometimes wearing metal armor <br>
 
 It is possible to perish from overheating as well from freezing. Go figure.
 
