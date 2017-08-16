@@ -29,3 +29,9 @@ Cold Water HydroPouch (uses Filtered Water HydroPouch) <br>
 
 Ice Cream <br>
 ![Shapeless](http://i.imgur.com/F50aFbz.png)
+
+Lucid Block <br>
+![](http://i.imgur.com/dCCvrh9.png)
+
+Lucid Dream Essence <br>
+![](http://i.imgur.com/N9Cj41g.png)
