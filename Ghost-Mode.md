@@ -10,4 +10,4 @@ Resurrection is achievable, if you've done the proper steps before you died. In 
 
 You need to place 4 soul sand blocks in a nice diamond, with a torch on the top of each one of them. In the middle, you'll need a lucid block.
 
-To enact the legit process, somehow place a NORMAL GOLDEN APPLE in the center of it all (so, inside of the lucid block. Dropping it in there from another person or dispenser should do). With the golden apple in place, step inside of the lucid block, watch the particle show, and get struck by lightning to feel alive again. The lucid block disappears shortly after.
+To enact the legit process, somehow place a NORMAL GOLDEN APPLE in the center of it all (so, inside of the lucid block. Dropping it in there from another person or dispenser should do). With the golden apple in place, step inside of the lucid block, watch the particle show, and get struck by lightning to feel alive again. The lucid block disappears shortly after, along with the golden apple.
