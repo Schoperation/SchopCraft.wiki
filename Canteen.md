@@ -10,10 +10,10 @@ To retrieve water, right click on water (or a cauldron with rainwater). The wate
 
 The water you'll get depends on the biome the water is in.
 
-Ocean -> Salt water
-Swamp -> Dirty
-Cold biomes -> Dirty, Cold, Fresh
-Other biomes -> Dirty, Fresh
+Ocean -> Salt water<br>
+Swamp -> Dirty<br>
+Cold biomes -> Dirty, Cold, Fresh<br>
+Other biomes -> Dirty, Fresh<br>
 
 Collecting from a cauldron (which acts like a rain collector) while it's raining will yield some nice, fresh rainwater.
 
