@@ -8,3 +8,6 @@
 [Wetness](https://github.com/Schoperation/SchopCraft/wiki/Wetness)<br/>
 [Ghost Mode](https://github.com/Schoperation/SchopCraft/wiki/Ghost-Mode)<br/>
 [Seasons](https://github.com/Schoperation/SchopCraft/wiki/Seasons)<br/>
+
+### Items<br/>
+
