@@ -36,4 +36,5 @@ Lucid Block <br>
 Lucid Dream Essence <br>
 ![](http://i.imgur.com/CcDEzuF.png)
 
+Towel <br>
 ![](https://i.imgur.com/vt6v5hc.png)
