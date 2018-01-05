@@ -1,1 +1,1 @@
-Coming soon mate! While you're waiting, get an attention span. Buy it, earn it, steal it, reach for it, whatever fits your personal philosophy of life.
+If you're reading this I'll do it later today I promise
